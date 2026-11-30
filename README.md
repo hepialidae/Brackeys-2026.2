@@ -1,6 +1,9 @@
 # Fumble
 *Love is like giving someone a gun and trusting them not to pull the trigger.*
-Fumble is a game about online dating, created for the 2026.2 Brackeys' Game Jam in collaboration with the talented artist Tiffany Stothard and amazing composer [Marco Amarelli](https://www.marcoamarelli.com/). In Fumble, you can message up to 18 guys, each with unique dialogue and storylines, and go on dates with them! Be careful, though. People might not be who they seem to be...
+
+Fumble is a game about online dating, created for the 2026.2 Brackeys' Game Jam in collaboration with the talented artist Tiffany Stothard and amazing composer [Marco Amarelli](https://www.marcoamarelli.com/). 
+
+In Fumble, you can message up to 18 guys, each with unique dialogue written by yours truly, and go on dates with them! You'll even get a cute photostrip afterwards! Be careful, though. People might not be who they seem to be...
 
 Fumble was created using Unity, C#, Ink, and Aesprite. No AI was used whatsoever.
 
