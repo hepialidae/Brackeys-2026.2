@@ -5,7 +5,7 @@ Licensor: [hepialidae](https://github.com/hepialidae)
 Repository (Further known as "software" in this document): Brackeys-2026.2;
 If the name of the repository is different as shown here, as long as the license exists in the program files, the license still applies.
 
-Contact: [LinkedIn](www.linkedin.com/in/courtney-whc) (High priority) Email: luminous.seelie@gmail.com
+Contact: [LinkedIn](www.linkedin.com/in/whc-courtney) (High priority) Email: luminous.seelie@gmail.com
 
 
 <https://polyformproject.org/licenses/noncommercial/1.0.0>
