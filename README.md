@@ -14,4 +14,6 @@ Source code: All script files are licensed under the [PolyForm Noncommercial Lic
 
 Art assets: [2026] [Tiffany Stothard] All rights reserved.
 
+Dialogue: [2026] [Courtney Wong] All rights reserved.
+
 Sound assets: All rights are retained by the original artists.
